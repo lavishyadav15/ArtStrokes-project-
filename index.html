@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ArtStrokes: The Art Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+  <div class="logo-area">
+    <img src="logo.png" alt="ArtStokes Logo" class="logo-img" />
+    <span class="site-name">ArtStokes</span>
+  </div>
+  <nav>
+    <a href="about.html">About Us</a>
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="categories.html">Categories</a>
+    <a href="login.html">Login</a>
+    <a href="cart.html" class="cart-icon">🛒<span class="cart-count"></span></a>
+  </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <h2>Welcome to ArtStrokes!</h2>
+    <h3>Explore, collect, or start selling your creative works today.</h3>
+    <p>Your favorite destination for beautiful artwork and creative stationery.</p>
+    <a href="#shop" class="btn">Explore Shop</a>
+  </section>
+
+  <!-- Shop Section -->
+  <section id="shop" class="content">
+    <h2>Shop Art & Stationery</h2>
+    <div class="products">
+      <div class="product-card">
+      <img src="img1.jpeg" alt="Product 1">
+      <h3>Abstract Painting</h3>
+      <p>₹2,500</p>
+      <div class="cart-action">
+      <button class="btn add-to-cart" 
+      data-name="Abstract Painting" 
+      data-price="2500"
+      data-img="https://via.placeholder.com/150">Add to Cart</button>
+      </div>
+      </div>
+
+      <div class="product-card">
+      <img src="img2.jpg" alt="painting">
+      <h3>Krishna Painting</h3>
+      <p>₹1,500</p>
+      <div class="cart-action">
+      <button class="btn add-to-cart" 
+      data-name="Krishna Painting" 
+      data-price="1500"
+      data-img="https://via.placeholder.com/150">Add to Cart</button>
+      </div>
+      </div>
+
+      <div class="product-card">
+      <img src="img3.jpg" alt="Product 3">
+      <h3>Portrait</h3>
+      <p>₹1,250</p>
+      <div class="cart-action">
+      <button class="btn add-to-cart" 
+      data-name="Portrait" 
+      data-price="1250"
+      data-img="https://via.placeholder.com/150">Add to Cart</button>
+      </div>
+      </div>
+
+      <div class="product-card">
+      <img src="img4.jpg" alt="Product 4">
+      <h3>Portrait 2</h3>
+      <p>₹1,250</p>
+      <div class="cart-action">
+      <button class="btn add-to-cart" 
+      data-name="Painting2" 
+      data-price="1250"
+      data-img="https://via.placeholder.com/150">Add to Cart</button>
+      </div>
+      </div>
+
+      <div class="product-card">
+      <img src="img5.jpg" alt="Product 5">
+      <h3>Landscape</h3>
+      <p>₹1,100</p>
+      <div class="cart-action">
+      <button class="btn add-to-cart" 
+      data-name="Painting3" 
+      data-price="1100"
+      data-img="https://via.placeholder.com/150">Add to Cart</button>
+      </div>
+      </div>
+
+      <div class="product-card">
+      <img src="img6.jpg" alt="Product 6">
+      <h3>Water Colors</h3>
+      <p>₹1,499</p>
+      <div class="cart-action">
+      <button class="btn add-to-cart" 
+      data-name="Painting4" 
+      data-price="1499"
+      data-img="https://via.placeholder.com/150">Add to Cart</button>
+      </div>
+      </div>
+
+      <div class="product-card">
+      <img src="img7.jpg" alt="Product 7">
+      <h3>Paint Brushes</h3>
+      <p>₹999</p>
+      <div class="cart-action">
+      <button class="btn add-to-cart" 
+      data-name="Painting5" 
+      data-price="999"
+      data-img="https://via.placeholder.com/150">Add to Cart</button>
+      </div>
+      </div>
+
+      <div class="product-card">
+      <img src="img8.jpg" alt="Product 8">
+      <h3>Acrylic Paints</h3>
+      <p>₹2,499</p>
+      <div class="cart-action">
+      <button class="btn add-to-cart" 
+      data-name="Painting6" 
+      data-price="2499"
+      data-img="https://via.placeholder.com/150">Add to Cart</button>
+      </div>
+      </div>
+
+      <div class="product-card">
+      <img src="img9.jpg" alt="Product 9">
+      <h3>Brush Pen</h3>
+      <p>₹1,999</p>
+      <div class="cart-action">
+      <button class="btn add-to-cart" 
+      data-name="Painting7" 
+      data-price="1999"
+      data-img="https://via.placeholder.com/150">Add to Cart</button>
+      </div>
+      </div>
+
+      <div class="product-card">
+      <img src="img10.jpg" alt="Product 9">
+      <h3>Sketch Book</h3>
+      <p>₹299</p>
+      <div class="cart-action">
+      <button class="btn add-to-cart" 
+      data-name="sketch book" 
+      data-price="299"
+      data-img="https://via.placeholder.com/150">Add to Cart</button>
+      </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- Categories Section -->
+ <section class="content" id="categories">
+  <h2>Browse by Category</h2>
+  <ul class="category-list">
+    <li>🎨<a href="categories.html#paintings">Paintings</a></li>
+    <li>🖼️<a href="categories.html#prints">Prints</a></li>
+    <li>📝<a href="categories.html#stationery">Stationery</a></li>
+    <li>🖌️<a href="categories.html#art-supplies">Art Supplies</a></li>
+  </ul>
+</section>
+
+
+  <!-- Login Section -->
+  <section id="login" class="content login-section">
+    <h2>Login to Your Account</h2>
+    <form>
+      <label>Email:</label>
+      <input type="email" placeholder="Enter your email" required />
+      
+      <label>Password:</label>
+      <input type="password" placeholder="Enter your password" required />
+      
+      <button type="submit" class="btn">Login</button>
+    </form>
+     <p class="create-account-text">
+    Don't have an account? <a href="register.html">Create Account</a>
+  </p>
+  </section>
+  
+ 
+
+  <!-- Footer -->
+<footer>
+  <p>&copy; 2026 ArtStokes. All rights reserved.</p>
+  <div class="social-footer">
+    <a href="https://www.instagram.com/artstrokes_by_khushi?igsh=MTlhYmo1YWVzN3E0aA==" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="social-icon">
+      <!-- Instagram SVG -->
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="#fff" viewBox="0 0 24 24">
+        <path d="M7.75 2h8.5A5.75 5.75 0 0122 7.75v8.5A5.75 5.75 0 0116.25 22h-8.5A5.75 5.75 0 012 16.25v-8.5A5.75 5.75 0 017.75 2zm0 1.5A4.25 4.25 0 003.5 7.75v8.5A4.25 4.25 0 007.75 20.5h8.5a4.25 4.25 0 004.25-4.25v-8.5a4.25 4.25 0 00-4.25-4.25h-8.5zm8.25 2a1.25 1.25 0 110 2.5 1.25 1.25 0 010-2.5zM12 7a5 5 0 110 10 5 5 0 010-10zm0 1.5a3.5 3.5 0 100 7 3.5 3.5 0 000-7z"/>
+      </svg>
+    </a>
+    <a href="https://www.youtube.com/@artstrokes_by_khushi" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="social-icon">
+      <!-- YouTube SVG -->
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="#fff" viewBox="0 0 24 24">
+        <path d="M19.8 7.2a2.53 2.53 0 00-1.78-1.8C16.64 5 12 5 12 5s-4.64 0-5.99.4a2.53 2.53 0 00-1.78 1.8A26.13 26.13 0 004 12a26.13 26.13 0 00.23 4.8 2.53 2.53 0 001.78 1.8C7.36 19 12 19 12 19s4.64 0 5.99-.4a2.53 2.53 0 001.78-1.8A26.13 26.13 0 0020 12a26.13 26.13 0 00-.2-4.8zM10 15.5v-7l6 3.5-6 3.5z"/>
+      </svg>
+    </a>
+  </div>
+</footer>
+<script>
+  // Load cart from localStorage
+  function loadCart() {
+    return JSON.parse(localStorage.getItem("cart")) || [];
+  }
+
+  // Save cart back to localStorage
+  function saveCart(cart) {
+    localStorage.setItem("cart", JSON.stringify(cart));
+  }
+
+  // Update cart display count
+  function updateCartCount() {
+    const cart = loadCart();
+    const count = cart.reduce((sum, item) => sum + item.qty, 0);
+    document.querySelector(".cart-count").textContent = count;
+  }
+
+  // Update Add to Cart buttons (change to - 1 + if already in cart)
+  function updateCartUI() {
+    const cart = loadCart();
+
+    document.querySelectorAll(".product-card").forEach(card => {
+      const name = card.querySelector("h3").textContent;
+      const action = card.querySelector(".cart-action");
+      const item = cart.find(i => i.name === name);
+
+      if (item) {
+        action.innerHTML = `
+          <div class="qty-control">
+            <button class="decrease">-</button>
+            <span class="qty">${item.qty}</span>
+            <button class="increase">+</button>
+          </div>
+        `;
+      } else {
+        const img = card.querySelector("img").src;
+        const price = card.querySelector("p").textContent.replace(/[^0-9.]/g, "");
+        action.innerHTML = `
+          <button class="add-to-cart" 
+            data-name="${name}" 
+            data-price="${price}" 
+            data-img="${img}">
+            Add to Cart
+          </button>
+        `;
+      }
+    });
+
+    updateCartCount();
+  }
+
+  // Handle clicks
+  document.addEventListener("click", function (e) {
+    const cart = loadCart();
+
+    // Add to cart
+    if (e.target.classList.contains("add-to-cart")) {
+      const btn = e.target;
+      const name = btn.dataset.name;
+      const price = parseFloat(btn.dataset.price);
+      const image = btn.dataset.img;
+
+      const existing = cart.find(i => i.name === name);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({ name, price, image, qty: 1 });
+      }
+
+      saveCart(cart);
+      updateCartUI();
+    }
+
+    // Increase
+    if (e.target.classList.contains("increase")) {
+      const name = e.target.closest(".product-card").querySelector("h3").textContent;
+      const item = cart.find(i => i.name === name);
+      if (item) item.qty++;
+      saveCart(cart);
+      updateCartUI();
+    }
+
+    // Decrease
+    if (e.target.classList.contains("decrease")) {
+      const name = e.target.closest(".product-card").querySelector("h3").textContent;
+      const index = cart.findIndex(i => i.name === name);
+      if (cart[index].qty > 1) {
+        cart[index].qty--;
+      } else {
+        cart.splice(index, 1);
+      }
+      saveCart(cart);
+      updateCartUI();
+    }
+  });
+
+  // Initial call
+  updateCartUI();
+</script>
+
+
+
+</body>
+</html>
+
